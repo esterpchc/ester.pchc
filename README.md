@@ -3,7 +3,7 @@
 <div align="center">
 
   <h1>Hi, I'm Ester!</h1>
-  <h3>Information Technology Student | Aspiring IT Professional</h3>
+  <h3>Information Technology Student</h3>
 
   <p>
     Building my knowledge in technology, programming, and software development.
